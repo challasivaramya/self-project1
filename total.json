@@ -1,0 +1,12 @@
+{
+    "EXPENSES": {
+        "total": 8800.0,
+        "travel": 8300.0,
+        "food": 500.0
+    },
+    "SAVINGS": {
+        "total": 350.0,
+        "pocket-money": 300.0,
+        "interest": 50.0
+    }
+}
